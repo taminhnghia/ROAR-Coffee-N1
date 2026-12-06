@@ -1,12 +1,12 @@
 {
-  "projectId": "ai-studio-applet-webapp-c0acc",
-  "appId": "1:373926880892:web:645488d06abb2b50960bf9",
-  "apiKey": "AIzaSyBebIvLxzlaYNnWbe_y0P3DZp3zzQkq1B0",
-  "authDomain": "ai-studio-applet-webapp-c0acc.firebaseapp.com",
-  "firestoreDatabaseId": "ai-studio-roarcoffeevietna-62a09f61-42be-457b-a0a5-94156155ab90",
-  "storageBucket": "ai-studio-applet-webapp-c0acc.firebasestorage.app",
-  "messagingSenderId": "373926880892",
+  "projectId": "gen-lang-client-0350972550",
+  "appId": "1:345354222835:web:2628650a634848778d4b86",
+  "apiKey": "AIzaSyBxFeqmEil2F9vDLOGPntzxcNVxcIywyBk",
+  "authDomain": "gen-lang-client-0350972550.firebaseapp.com",
+  "firestoreDatabaseId": "ai-studio-roarcoffeevietna-708ed879-ecd3-48a9-b69c-ed74c154b8c7",
+  "storageBucket": "gen-lang-client-0350972550.firebasestorage.app",
+  "messagingSenderId": "345354222835",
   "measurementId": "",
-  "oAuthClientId": "373926880892-jhtt2nbghunb7a2umsqsfids541b1vlu.apps.googleusercontent.com",
+  "oAuthClientId": "345354222835-1k89657hf8uaugqrm3brsg7f26qnqr07.apps.googleusercontent.com",
   "recaptchaSiteKey": ""
 }
