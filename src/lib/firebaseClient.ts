@@ -153,6 +153,14 @@ export async function signInWithGoogleSmart(): Promise<{
     if (code === 'auth/popup-closed-by-user') {
       return { user: null, redirected: false };
     }
+    if (code === 'auth/unauthorized-domain') {
+      const host = typeof window !== 'undefined' ? window.location.hostname : '';
+      return {
+        user: null,
+        redirected: false,
+        error: `Tên miền "${host}" chưa được thêm vào Authorized domains của Firebase Auth (project ${firebaseConfig.projectId}). Vui lòng mở Firebase Console → Authentication → Settings → Authorized domains và thêm "${host}".`,
+      };
+    }
     return {
       user: null,
       redirected: false,
